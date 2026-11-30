@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796003364089,
+  "rev": 1796003390856,
   "start": "2026-10-05",
   "startWeek": "B",
   "classes": [
@@ -288,7 +288,7 @@
           "desc": ""
         }
       },
-      "mac": "part"
+      "mac": "yes"
     },
     {
       "id": "kmva4jz2roety4",
