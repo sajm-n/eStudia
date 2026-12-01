@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796003390856,
+  "rev": 1796103931633,
   "start": "2026-10-05",
   "startWeek": "B",
   "classes": [
@@ -385,7 +385,7 @@
       "url": "",
       "at": 1796003364089,
       "note": "",
-      "done": false,
+      "done": true,
       "cat": "report"
     }
   ],
