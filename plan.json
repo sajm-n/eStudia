@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796109882973,
+  "rev": 1796136186795,
   "start": "2026-10-05",
   "startWeek": "B",
   "classes": [
@@ -398,6 +398,20 @@
       "time": "08:00",
       "url": "",
       "at": 1796109882973,
+      "note": "",
+      "done": false,
+      "cat": "exam"
+    },
+    {
+      "id": "kmx4t3zje2k116",
+      "text": "",
+      "sid": "kmva1lv76ygz0j",
+      "cid": "",
+      "date": "",
+      "due": "2026-12-08",
+      "time": "15:15",
+      "url": "",
+      "at": 1796136186794,
       "note": "",
       "done": false,
       "cat": "exam"
