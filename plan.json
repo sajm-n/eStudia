@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796847191533,
+  "rev": 1796847387379,
   "start": "2026-10-05",
   "startWeek": "B",
   "classes": [
@@ -359,8 +359,8 @@
       "sid": "kmva4jz2roety4",
       "cid": "",
       "date": "",
-      "due": "2026-12-11",
-      "time": "15:50",
+      "due": "2026-12-10",
+      "time": "15:00",
       "url": "",
       "at": 1795192159840,
       "note": "zadania z list\nod początku do indukcji matematycznej",
