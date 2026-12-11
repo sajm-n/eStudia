@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796847387379,
+  "rev": 1797003516405,
   "start": "2026-10-05",
   "startWeek": "B",
   "classes": [
@@ -199,6 +199,12 @@
       "id": "kmxeei6lf1xmtg",
       "cid": "c07",
       "date": "2026-12-08",
+      "off": true
+    },
+    {
+      "id": "kmxj5hvck4zxbm",
+      "cid": "c13",
+      "date": "2026-12-11",
       "off": true
     }
   ],
